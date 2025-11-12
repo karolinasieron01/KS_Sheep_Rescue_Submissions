@@ -1,0 +1,37 @@
+# ===============
+# Unity Generated Files
+# ===============
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools/
+
+# Logs
+*.log
+
+# Memory snapshots (taken on crash)
+/Assets/AssetStoreTools/
+
+# Unity Editor-specific files
+*.unityproj
+*.redir
+*.user
+*.pid
+*.exe.mdb
+*.pdb
+*.suo
+*.sln.idef
+
+# macOS files
+.DS_Store
+
+# Visual Studio files
+.vs/
+
+# Rider files
+.idea/
+
+# VS Code files
+.vscode/

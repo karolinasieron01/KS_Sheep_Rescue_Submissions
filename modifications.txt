@@ -1,0 +1,8 @@
+Project Modifications for Sheep Rescue Tutorial:
+
+1. Visual Atmosphere Change (Game Scene):
+   -I selected the 'Main Camera', changed its 'Clear Flags' to 'Solid Color', and selected a new background color for pink.
+
+2. UI/Usability Improvements (Title Scene):
+   -I selected the 'Start Button' and changed its 'Normal Color' to Green.
+   - Then I also selected the 'Quit Button' and changed its 'Normal Color' to Red.
